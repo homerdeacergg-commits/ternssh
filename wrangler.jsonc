@@ -12,8 +12,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "ssh",
-      "database_id": "f428aa20-cfff-4222-bc21-1bd7dd3fac13",
+      "database_name": "ternssh",
+      "database_id": "505c2e4e-aafd-4e65-be7c-747f98bffd91",
       "migrations_dir": "server/migrations"
     }
   ],
